@@ -19,7 +19,7 @@
 <tr>
 <td width="600">
 
-Hola pibes, soy un estudiante de Ingeniería en Sistemas.
+Holam, soy un estudiante de Ingeniería en Sistemas.
 
 Me interesa el desarrollo de software, la creación de videojuegos y todo lo relacionado con el arte y la música (esto último más jeje).
 
@@ -42,11 +42,7 @@ Aun así, sinceramente, lo daría todo por aparecer en los créditos de un video
 </p>
 
 <p align="center">
-  <b>Jon es mi mejor amigo jeje ♬</b>
-</p>
-
-<p align="center">
-  <i>"Pum Ta Ta Pum Mandarina"</i>
+  <i>Pum Ta Ta Pum Mandarina</i>
 </p>
 
 ---
