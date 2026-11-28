@@ -43,7 +43,7 @@ Aun así, sinceramente, lo daría todo por aparecer en los créditos de un video
 
 <p align="center">
   <a href="https://open.spotify.com/track/6nJPHXRpKYv2yqtalEjKy5">
-    <i>Got the Life — Korn</i>
+    <img src="https://img.shields.io/badge/♫_Got_the_Life_—_Korn-A98A55?style=for-the-badge&logo=spotify&logoColor=white&labelColor=594936">
   </a>
 </p>
 
