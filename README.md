@@ -23,7 +23,7 @@ Holam, soy un estudiante de Ingeniería en Sistemas.
 
 Me interesa el desarrollo de software, la creación de videojuegos y todo lo relacionado con el arte y la música (esto último más jeje).
 
-Mi defecto es que soy muuuuy perezoso 🐈‍⬛.
+Mi defecto es que me estanco mucho.
 
 Entre mis objetivos están convertirme en ingeniero de Sistemas Informáticos, desarrollar mis propios videojuegos o participar en su creación. También me gusta escribir letras de canciones, aunque casi siempre termino quedándome en las primeras versiones. Algún día quisiera hacer mi propia música...
 
