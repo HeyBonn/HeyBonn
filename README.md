@@ -35,7 +35,7 @@ Aun así, sinceramente, lo daría todo por aparecer en los créditos de un video
 
 ---
 
-<h3 align="center">🛸 Currently listening to</h3>
+<h3 align="center">Me encanta</h3>
 
 <p align="center">
   <img src="https://dl.glitter-graphics.com/pub/491/491067s49207rhws.gif" alt="GIF decorativo">
@@ -45,7 +45,17 @@ Aun así, sinceramente, lo daría todo por aparecer en los créditos de un video
   <a href="https://open.spotify.com/track/6nJPHXRpKYv2yqtalEjKy5">
     <img src="https://img.shields.io/badge/♫_Got_the_Life_—_Korn-A98A55?style=for-the-badge&logo=spotify&logoColor=white&labelColor=594936">
   </a>
+
+  <a href="https://open.spotify.com/track/22kfYOqYgQD3uxJFLR5dzL">
+  <img src="https://img.shields.io/badge/♫_A_Kind_of_Deutsch_—_And_One-B34337?style=for-the-badge&logo=spotify&logoColor=white&labelColor=000000">
+  </a>
+
+  <a href="https://open.spotify.com/track/1GgAEHddk7C6labd6CmGyd">
+  <img src="https://img.shields.io/badge/♫_The_Hammer_—_Dethklok-4a2851?style=for-the-badge&logo=spotify&logoColor=white&labelColor=150717">
+  </a>
 </p>
+
+
 
 ---
 
